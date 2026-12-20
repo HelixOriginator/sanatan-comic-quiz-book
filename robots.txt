@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://helixoriginator.github.io/sanatan-comic-quiz-book/sitemap.xml
